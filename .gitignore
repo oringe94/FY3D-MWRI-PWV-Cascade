@@ -1,0 +1,13 @@
+# MATLAB temporary and binary files
+*.asv
+*.autosave
+*.m~
+*.fig
+*.mex*
+*.slxc
+*.mat
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
